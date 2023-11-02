@@ -41,7 +41,7 @@
 
 - Link pull requests to relevant issues by mentioning the issue number in the description.
 
-## Continuous Integration (CI)
+## Continuous Integration
 
 - Integrate CI/CD tools to automate testing and deployment processes. Ensure that the CI pipeline runs on every PR to catch issues early.
 
